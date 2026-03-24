@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**ndalabuilds/ndalabuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI automations, internal tools, and lean business software.
 
-Here are some ideas to get you started:
+## What I work on
+- n8n automations
+- Firebase apps
+- AI-assisted workflows
+- Internal dashboards and ops tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+Helping small businesses automate repetitive work and ship useful internal software faster.
+
+## Stack
+n8n • Firebase • GitHub • ChatGPT • Claude • Google Workspace
+
+## Contact
+ndalabuilds@esinya.com
